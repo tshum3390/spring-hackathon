@@ -314,3 +314,8 @@ main > section {
 
 /* S1: Sticky header */
 
+.site-header{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
